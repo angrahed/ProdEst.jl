@@ -1,0 +1,35 @@
+spec,kind,name,value
+prodest_nm,b,lg, 6.09518797293683e-01
+prodest_nm,b,k,-1.21021058633534e-01
+prodest_nm,b,mg, 7.63221427638431e-01
+prodest,b,lg, 6.05145622795527e-01
+prodest,b,k,-8.61567462296526e-02
+prodest,b,mg, 7.75294177730053e-01
+prodest_price_nm,b,lg, 3.89552588875387e-01
+prodest_price_nm,b,k,-3.97894902441167e-01
+prodest_price_nm,b,mg, 1.16733046385800e+00
+prodest_price_nm,b,pm, 6.85333540349842e-01
+prodest_price,b,lg, 3.77248291734169e-01
+prodest_price,b,k,-3.90078678484769e-01
+prodest_price,b,mg, 1.16319301459213e+00
+prodest_price,b,pm, 6.63013592581575e-01
+prodest_nm,crit,value, 2.37863078908779e-06
+prodest,crit,value, 4.40576926013954e-07
+prodest_nm,critqr,value, 2.37914532410222e-06
+prodest,critqr,value, 4.40564152424589e-07
+prodest,crit,N, 4.09400000000000e+03
+acfest,b,k,-2.30459848742059e-01
+acfest,b,mg, 9.18214825009386e-01
+acfest,b,lg, 4.93521762455653e-01
+acfest_second,b,k,-1.87429999249739e-01
+acfest_second,b,mg, 8.55107005476796e-01
+acfest_second,b,lg, 5.28646296446208e-01
+markupest,b,lg, 6.09518797293683e-01
+markupest,b,k,-1.21021058633534e-01
+markupest,b,mg, 7.63221427638431e-01
+markupest_raw,b,lg, 6.09518797293683e-01
+markupest_raw,b,k,-1.21021058633534e-01
+markupest_raw,b,mg, 7.63221427638431e-01
+markupest_l,b,lg, 6.09518797293683e-01
+markupest_l,b,k,-1.21021058633534e-01
+markupest_l,b,mg, 7.63221427638431e-01

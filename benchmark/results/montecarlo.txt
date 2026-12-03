@@ -1,0 +1,274 @@
+OP. No exit; capital
+  l    true  0.600  mean  0.5998  s.d. 0.0035  mean s.e. 0.0033  coverage 0.950
+  k    true  0.300  mean  0.3004  s.d. 0.0127  mean s.e. 0.0124  coverage 0.937
+OP. No exit; capital and age
+  l    true  0.600  mean  0.5998  s.d. 0.0035  mean s.e. 0.0033  coverage 0.943
+  k    true  0.300  mean  0.3007  s.d. 0.0123  mean s.e. 0.0121  coverage 0.940
+  age  true -0.010  mean -0.0099  s.d. 0.0016  mean s.e. 0.0016  coverage 0.940
+LP. No exit; capital
+  l    true  0.600  mean  0.5998  s.d. 0.0035  mean s.e. 0.0033  coverage 0.950
+  k    true  0.300  mean  0.3004  s.d. 0.0126  mean s.e. 0.0125  coverage 0.940
+LP. No exit; capital and age
+  l    true  0.600  mean  0.5998  s.d. 0.0035  mean s.e. 0.0033  coverage 0.943
+  k    true  0.300  mean  0.3007  s.d. 0.0123  mean s.e. 0.0121  coverage 0.940
+  age  true -0.010  mean -0.0099  s.d. 0.0016  mean s.e. 0.0016  coverage 0.940
+ACF. No exit; capital
+  labour-shock root found in 300 of 300 panels; closer to OLS than the estimate in 300
+  l    true  0.600  mean  0.5990  s.d. 0.0103  mean s.e. 0.0106  coverage 0.960
+  k    true  0.300  mean  0.3007  s.d. 0.0129  mean s.e. 0.0132  coverage 0.953
+ACF. No exit; capital; persistent labour shock
+  labour-shock root found in 295 of 300 panels; closer to OLS than the estimate in 295
+  l    true  0.600  mean  0.5984  s.d. 0.0176  mean s.e. 0.0180  coverage 0.947
+  k    true  0.300  mean  0.3011  s.d. 0.0144  mean s.e. 0.0151  coverage 0.963
+ACF. No exit; capital and age
+  labour-shock root found in 300 of 300 panels; closer to OLS than the estimate in 300
+  l    true  0.600  mean  0.5990  s.d. 0.0103  mean s.e. 0.0106  coverage 0.960
+  k    true  0.300  mean  0.3010  s.d. 0.0126  mean s.e. 0.0129  coverage 0.950
+  age  true -0.010  mean -0.0099  s.d. 0.0015  mean s.e. 0.0016  coverage 0.947
+ACF, moments on output. No exit; capital
+  labour-shock root found in 299 of 300 panels; closer to OLS than the estimate in 299
+  l    true  0.600  mean  0.5990  s.d. 0.0111  mean s.e. 0.0117  coverage 0.960
+  k    true  0.300  mean  0.3009  s.d. 0.0133  mean s.e. 0.0137  coverage 0.943
+OP. Exit; capital and age; no correction
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0035  coverage 0.947
+  k    true  0.300  mean  0.2807  s.d. 0.0125  mean s.e. 0.0122  coverage 0.660
+  age  true -0.010  mean -0.0149  s.d. 0.0016  mean s.e. 0.0016  coverage 0.147
+OP. Exit; capital and age; corrected
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0035  coverage 0.947
+  k    true  0.300  mean  0.2977  s.d. 0.0136  mean s.e. 0.0145  coverage 0.960
+  age  true -0.010  mean -0.0104  s.d. 0.0021  mean s.e. 0.0023  coverage 0.963
+OP. Exit; capital and age; corrected, Stata's timing
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0035  coverage 0.947
+  k    true  0.300  mean  0.2909  s.d. 0.0162  mean s.e. 0.0179  coverage 0.937
+  age  true -0.010  mean -0.0121  s.d. 0.0031  mean s.e. 0.0037  coverage 0.943
+LP. Exit; capital and age; no correction
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0035  coverage 0.947
+  k    true  0.300  mean  0.2807  s.d. 0.0125  mean s.e. 0.0122  coverage 0.663
+  age  true -0.010  mean -0.0149  s.d. 0.0016  mean s.e. 0.0016  coverage 0.147
+LP. Exit; capital and age; corrected
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0035  coverage 0.947
+  k    true  0.300  mean  0.2977  s.d. 0.0136  mean s.e. 0.0145  coverage 0.960
+  age  true -0.010  mean -0.0104  s.d. 0.0021  mean s.e. 0.0023  coverage 0.963
+ACF. Exit; capital and age; no correction
+  labour-shock root found in 273 of 300 panels; closer to OLS than the estimate in 273
+  l    true  0.600  mean  0.5986  s.d. 0.0107  mean s.e. 0.0114  coverage 0.953
+  k    true  0.300  mean  0.2851  s.d. 0.0131  mean s.e. 0.0129  coverage 0.767
+  age  true -0.010  mean -0.0142  s.d. 0.0014  mean s.e. 0.0015  coverage 0.217
+ACF. Exit; capital and age; corrected
+  labour-shock root found in 300 of 300 panels; closer to OLS than the estimate in 300
+  l    true  0.600  mean  0.5990  s.d. 0.0105  mean s.e. 0.0113  coverage 0.967
+  k    true  0.300  mean  0.2966  s.d. 0.0142  mean s.e. 0.0146  coverage 0.953
+  age  true -0.010  mean -0.0109  s.d. 0.0019  mean s.e. 0.0022  coverage 0.953
+OP. Exit; capital only; no correction
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0036  coverage 0.950
+  k    true  0.300  mean  0.2660  s.d. 0.0111  mean s.e. 0.0115  coverage 0.157
+OP. Exit; capital only; corrected
+  l    true  0.600  mean  0.6002  s.d. 0.0037  mean s.e. 0.0036  coverage 0.950
+  k    true  0.300  mean  0.2641  s.d. 0.1116  mean s.e. 0.0283  coverage 0.850
+BB. Firm effect; input dynamics
+  common factor restrictions rejected at 5% in 265 of 300 panels
+  l    true  0.600  mean  0.7272  s.d. 0.0370  mean s.e. 0.0355  coverage 0.077
+  k    true  0.300  mean  0.3076  s.d. 0.0650  mean s.e. 0.0333  coverage 0.887
+  ρ    true  0.700  mean  0.6450  s.d. 0.0292  mean s.e. 0.0218  coverage 0.273
+BB, two steps. Firm effect; input dynamics
+  common factor restrictions rejected at 5% in 245 of 300 panels
+  l    true  0.600  mean  0.7268  s.d. 0.0420  mean s.e. 0.0387  coverage 0.117
+  k    true  0.300  mean  0.2891  s.d. 0.1173  mean s.e. 0.0389  coverage 0.887
+  ρ    true  0.700  mean  0.6567  s.d. 0.0447  mean s.e. 0.0240  coverage 0.457
+BB, collapsed. Firm effect; input dynamics
+  common factor restrictions rejected at 5% in 58 of 300 panels
+  l    true  0.600  mean  0.6539  s.d. 0.0923  mean s.e. 0.0753  coverage 0.797
+  k    true  0.300  mean  0.2198  s.d. 0.3025  mean s.e. 0.1099  coverage 0.897
+  ρ    true  0.700  mean  0.6908  s.d. 0.1001  mean s.e. 0.0419  coverage 0.757
+BB, lags by timing. Firm effect; input dynamics
+  common factor restrictions rejected at 5% in 97 of 300 panels
+  l    true  0.600  mean  0.6781  s.d. 0.0226  mean s.e. 0.0240  coverage 0.123
+  k    true  0.300  mean  0.3540  s.d. 0.0284  mean s.e. 0.0271  coverage 0.470
+  ρ    true  0.700  mean  0.6475  s.d. 0.0153  mean s.e. 0.0164  coverage 0.113
+BB, lags by timing, collapsed. Firm effect; input dynamics
+  common factor restrictions rejected at 5% in 24 of 300 panels
+  l    true  0.600  mean  0.6289  s.d. 0.0361  mean s.e. 0.0397  coverage 0.850
+  k    true  0.300  mean  0.3242  s.d. 0.0794  mean s.e. 0.0816  coverage 0.907
+  ρ    true  0.700  mean  0.6783  s.d. 0.0324  mean s.e. 0.0348  coverage 0.873
+OP. Firm effect; input dynamics
+  l    true  0.600  mean  0.7768  s.d. 0.0062  mean s.e. 0.0063  coverage 0.000
+  k    true  0.300  mean  0.3070  s.d. 0.0053  mean s.e. 0.0052  coverage 0.730
+LP. Firm effect; input dynamics
+  l    true  0.600  mean  0.5999  s.d. 0.0021  mean s.e. 0.0022  coverage 0.960
+  k    true  0.300  mean  0.4277  s.d. 0.0039  mean s.e. 0.0038  coverage 0.000
+ACF. Firm effect; input dynamics
+  labour-shock root found in 0 of 300 panels; closer to OLS than the estimate in 0
+  l    true  0.600  mean  0.6280  s.d. 0.0279  mean s.e. 0.0284  coverage 0.783
+  k    true  0.300  mean  0.4094  s.d. 0.0197  mean s.e. 0.0199  coverage 0.000
+BB. Firm effect; input dynamics; 5,000 firms
+  common factor restrictions rejected at 5% in 61 of 100 panels
+  l    true  0.600  mean  0.6468  s.d. 0.0202  mean s.e. 0.0235  coverage 0.440
+  k    true  0.300  mean  0.3143  s.d. 0.0251  mean s.e. 0.0229  coverage 0.850
+  ρ    true  0.700  mean  0.6770  s.d. 0.0115  mean s.e. 0.0119  coverage 0.430
+BB, lags by timing, collapsed. Firm effect; input dynamics; 5,000 firms
+  common factor restrictions rejected at 5% in 9 of 100 panels
+  l    true  0.600  mean  0.6071  s.d. 0.0173  mean s.e. 0.0190  coverage 0.960
+  k    true  0.300  mean  0.3092  s.d. 0.0335  mean s.e. 0.0367  coverage 0.950
+  ρ    true  0.700  mean  0.6939  s.d. 0.0158  mean s.e. 0.0170  coverage 0.940
+BB. Firm effect; input dynamics; one panel of 200,000 firms
+  common factor restrictions rejected at 5% in 0 of 1 panels
+  l    true  0.600  mean  0.6045  s.d. NaN  mean s.e. 0.0051  coverage 1.000
+  k    true  0.300  mean  0.2991  s.d. NaN  mean s.e. 0.0053  coverage 1.000
+  ρ    true  0.700  mean  0.6985  s.d. NaN  mean s.e. 0.0023  coverage 1.000
+BB, lags by timing, collapsed. No firm effect; input dynamics
+  common factor restrictions rejected at 5% in 29 of 300 panels
+  l    true  0.600  mean  0.6245  s.d. 0.0355  mean s.e. 0.0376  coverage 0.880
+  k    true  0.300  mean  0.3214  s.d. 0.0649  mean s.e. 0.0672  coverage 0.933
+  ρ    true  0.700  mean  0.6817  s.d. 0.0317  mean s.e. 0.0340  coverage 0.887
+LP. No firm effect; input dynamics
+  l    true  0.600  mean  0.5999  s.d. 0.0022  mean s.e. 0.0022  coverage 0.957
+  k    true  0.300  mean  0.2999  s.d. 0.0096  mean s.e. 0.0095  coverage 0.953
+ACF. No firm effect; input dynamics
+  labour-shock root found in 292 of 300 panels; closer to OLS than the estimate in 0
+  l    true  0.600  mean  0.5979  s.d. 0.0322  mean s.e. 0.0325  coverage 0.957
+  k    true  0.300  mean  0.3008  s.d. 0.0183  mean s.e. 0.0182  coverage 0.977
+OP. No firm effect; input dynamics
+  l    true  0.600  mean  0.7668  s.d. 0.0060  mean s.e. 0.0061  coverage 0.000
+  k    true  0.300  mean  0.2162  s.d. 0.0086  mean s.e. 0.0086  coverage 0.000
+OP. No firm effect; input dynamics without the investment shock
+  l    true  0.600  mean  0.5999  s.d. 0.0022  mean s.e. 0.0022  coverage 0.957
+  k    true  0.300  mean  0.3004  s.d. 0.0126  mean s.e. 0.0124  coverage 0.940
+OP. Firm effect; input dynamics without the investment shock
+  l    true  0.600  mean  0.5999  s.d. 0.0021  mean s.e. 0.0022  coverage 0.957
+  k    true  0.300  mean  0.4360  s.d. 0.0038  mean s.e. 0.0037  coverage 0.000
+BB. No firm effect; no input dynamics
+  common factor restrictions rejected at 5% in 300 of 300 panels
+  l    true  0.600  mean  0.8913  s.d. 0.1046  mean s.e. 0.0351  coverage 0.000
+  k    true  0.300  mean  0.1903  s.d. 0.0844  mean s.e. 0.0696  coverage 0.747
+  ρ    true  0.700  mean  0.6226  s.d. 0.1989  mean s.e. 0.0294  coverage 0.770
+BB. No firm effect; no input dynamics; 5,000 firms
+  common factor restrictions rejected at 5% in 100 of 100 panels
+  l    true  0.600  mean  0.8870  s.d. 0.1109  mean s.e. 0.0343  coverage 0.000
+  k    true  0.300  mean  0.1773  s.d. 0.0718  mean s.e. 0.0457  coverage 0.350
+  ρ    true  0.700  mean  0.6353  s.d. 0.2057  mean s.e. 0.0187  coverage 0.850
+Markups. Cobb-Douglas technology; 1,000 firms
+  l    true  0.600  mean  0.5972  s.d. 0.0204  mean s.e. 0.0207  coverage 0.957
+  k    true  0.300  mean  0.3002  s.d. 0.0159  mean s.e. 0.0170  coverage 0.967
+  l^2  true  0.000  mean  0.0002  s.d. 0.0150  mean s.e. 0.0154  coverage 0.960
+  l*k  true  0.000  mean  0.0013  s.d. 0.0451  mean s.e. 0.0448  coverage 0.927
+  k^2  true  0.000  mean  0.0006  s.d. 0.0210  mean s.e. 0.0215  coverage 0.953
+  more than one root with labour rising in the innovation: 27 of 300 panels; largest error in labour's coefficient 0.064
+  correlation with the true markup: Cobb-Douglas 1.000, translog 0.959, Cobb-Douglas without the correction 0.857
+  mean markup over the true mean: Cobb-Douglas 0.997 (s.d. 0.029), translog 0.996 (s.d. 0.029)
+  root mean squared error of labour's elasticity: Cobb-Douglas 0.0137, translog 0.0315
+Markups. Translog technology; 500 firms
+  l    true  0.600  mean  0.5958  s.d. 0.0303  mean s.e. 0.0299  coverage 0.963
+  k    true  0.300  mean  0.2990  s.d. 0.0246  mean s.e. 0.0245  coverage 0.947
+  l^2  true -0.030  mean -0.0310  s.d. 0.0230  mean s.e. 0.0221  coverage 0.927
+  l*k  true  0.050  mean  0.0523  s.d. 0.0663  mean s.e. 0.0640  coverage 0.937
+  k^2  true -0.020  mean -0.0189  s.d. 0.0311  mean s.e. 0.0306  coverage 0.953
+  more than one root with labour rising in the innovation: 22 of 300 panels; largest error in labour's coefficient 0.101
+  correlation with the true markup: Cobb-Douglas 0.949, translog 0.923, Cobb-Douglas without the correction 0.807
+  mean markup over the true mean: Cobb-Douglas 0.993 (s.d. 0.044), translog 0.994 (s.d. 0.044)
+  root mean squared error of labour's elasticity: Cobb-Douglas 0.0402, translog 0.0465
+Markups. Translog technology; 1,000 firms
+  l    true  0.600  mean  0.5972  s.d. 0.0204  mean s.e. 0.0207  coverage 0.957
+  k    true  0.300  mean  0.3002  s.d. 0.0159  mean s.e. 0.0170  coverage 0.967
+  l^2  true -0.030  mean -0.0298  s.d. 0.0150  mean s.e. 0.0154  coverage 0.960
+  l*k  true  0.050  mean  0.0513  s.d. 0.0451  mean s.e. 0.0448  coverage 0.927
+  k^2  true -0.020  mean -0.0194  s.d. 0.0210  mean s.e. 0.0215  coverage 0.953
+  more than one root with labour rising in the innovation: 24 of 300 panels; largest error in labour's coefficient 0.064
+  correlation with the true markup: Cobb-Douglas 0.949, translog 0.960, Cobb-Douglas without the correction 0.807
+  mean markup over the true mean: Cobb-Douglas 0.994 (s.d. 0.029), translog 0.996 (s.d. 0.029)
+  root mean squared error of labour's elasticity: Cobb-Douglas 0.0361, translog 0.0315
+Markups. Translog technology; 5,000 firms
+  l    true  0.600  mean  0.6000  s.d. 0.0087  mean s.e. 0.0091  coverage 0.980
+  k    true  0.300  mean  0.2996  s.d. 0.0074  mean s.e. 0.0074  coverage 0.940
+  l^2  true -0.030  mean -0.0289  s.d. 0.0067  mean s.e. 0.0068  coverage 0.980
+  l*k  true  0.050  mean  0.0489  s.d. 0.0176  mean s.e. 0.0196  coverage 0.980
+  k^2  true -0.020  mean -0.0192  s.d. 0.0090  mean s.e. 0.0094  coverage 0.990
+  more than one root with labour rising in the innovation: 8 of 100 panels; largest error in labour's coefficient 0.021
+  correlation with the true markup: Cobb-Douglas 0.949, translog 0.992, Cobb-Douglas without the correction 0.806
+  mean markup over the true mean: Cobb-Douglas 0.997 (s.d. 0.013), translog 1.000 (s.d. 0.013)
+  root mean squared error of labour's elasticity: Cobb-Douglas 0.0327, translog 0.0136
+ACF, gross output. Price of materials in the control function
+  l    true  0.300  mean  0.2961  s.d. 0.0360  mean s.e. 0.0362  coverage 0.947
+  m    true  0.500  mean  0.4955  s.d. 0.0343  mean s.e. 0.0362  coverage 0.957
+  k    true  0.200  mean  0.2057  s.d. 0.0346  mean s.e. 0.0365  coverage 0.953
+  aggregate markup, sales-weighted       true  1.258  mean  1.2484  s.d. 0.0875  mean s.e. 0.0917  coverage 0.953
+  aggregate markup, cost-weighted        true  1.223  mean  1.2137  s.d. 0.0850  mean s.e. 0.0891  coverage 0.957
+  mean log markdown of labour            true  0.000  mean -0.0095  s.d. 0.1443  mean s.e. 0.1459  coverage 0.957
+  mean log markdown differs from zero at 5% in 13 of 300 panels; correlation of the markup with the true one 0.999
+ACF, gross output. Investment as the proxy
+  l    true  0.300  mean  0.2961  s.d. 0.0360  mean s.e. 0.0362  coverage 0.947
+  m    true  0.500  mean  0.4955  s.d. 0.0343  mean s.e. 0.0362  coverage 0.957
+  k    true  0.200  mean  0.2057  s.d. 0.0346  mean s.e. 0.0365  coverage 0.953
+  aggregate markup, sales-weighted       true  1.258  mean  1.2484  s.d. 0.0875  mean s.e. 0.0917  coverage 0.953
+  aggregate markup, cost-weighted        true  1.223  mean  1.2137  s.d. 0.0850  mean s.e. 0.0891  coverage 0.957
+  mean log markdown of labour            true  0.000  mean -0.0095  s.d. 0.1443  mean s.e. 0.1459  coverage 0.957
+  mean log markdown differs from zero at 5% in 13 of 300 panels; correlation of the markup with the true one 0.999
+ACF, gross output. Price of materials left out of the control function (6 panels without a root, left out)
+  l    true  0.300  mean  0.5892  s.d. 0.0313  mean s.e. 0.0381  coverage 0.048
+  m    true  0.500  mean  0.7505  s.d. 0.0126  mean s.e. 0.0152  coverage 0.003
+  k    true  0.200  mean -0.1252  s.d. 0.0111  mean s.e. 0.0147  coverage 0.000
+  aggregate markup, sales-weighted       true  1.258  mean  1.8606  s.d. 0.0330  mean s.e. 0.0400  coverage 0.003
+  aggregate markup, cost-weighted        true  1.223  mean  1.8006  s.d. 0.0323  mean s.e. 0.0389  coverage 0.003
+  mean log markdown of labour            true  0.000  mean  0.2674  s.d. 0.0710  mean s.e. 0.0847  coverage 0.231
+  mean log markdown differs from zero at 5% in 226 of 294 panels; correlation of the markup with the true one 0.697
+ACF, gross output. No price shock to materials (5 panels without a root, left out; 10 panels with an elasticity below zero, left out of the markups)
+  l    true  0.300  mean  0.2682  s.d. 0.2040  mean s.e. 0.4091  coverage 0.983
+  m    true  0.500  mean  1.2758  s.d. 0.7915  mean s.e. 1.7291  coverage 0.112
+  k    true  0.200  mean -0.4058  s.d. 0.5866  mean s.e. 1.1600  coverage 0.098
+  aggregate markup, sales-weighted       true  1.259  mean  3.2801  s.d. 0.4493  mean s.e. 0.4526  coverage 0.084
+  aggregate markup, cost-weighted        true  1.224  mean  3.1888  s.d. 0.4366  mean s.e. 0.4401  coverage 0.084
+  mean log markdown of labour            true  0.000  mean -0.9813  s.d. 0.3951  mean s.e. 1.0020  coverage 0.119
+  mean log markdown differs from zero at 5% in 251 of 285 panels; correlation of the markup with the true one 1.000
+ACF, gross output. Price as persistent as productivity (3 panels with an elasticity below zero, left out of the markups)
+  l    true  0.300  mean  0.2698  s.d. 0.0339  mean s.e. 0.0364  coverage 0.723
+  m    true  0.500  mean  0.5438  s.d. 0.2154  mean s.e. 0.2932  coverage 0.867
+  k    true  0.200  mean -0.8152  s.d. 0.6849  mean s.e. 0.2841  coverage 0.310
+  aggregate markup, sales-weighted       true  1.259  mean  1.4002  s.d. 0.4503  mean s.e. 0.5117  coverage 0.869
+  aggregate markup, cost-weighted        true  1.223  mean  1.3613  s.d. 0.4377  mean s.e. 0.4975  coverage 0.872
+  mean log markdown of labour            true  0.000  mean -0.1636  s.d. 0.3074  mean s.e. 0.5018  coverage 0.859
+  mean log markdown differs from zero at 5% in 42 of 297 panels; correlation of the markup with the true one 0.999
+ACF, gross output. Price in the control function; 5,000 firms
+  l    true  0.300  mean  0.3000  s.d. 0.0154  mean s.e. 0.0158  coverage 0.950
+  m    true  0.500  mean  0.4982  s.d. 0.0131  mean s.e. 0.0159  coverage 0.980
+  k    true  0.200  mean  0.2014  s.d. 0.0130  mean s.e. 0.0159  coverage 0.970
+  aggregate markup, sales-weighted       true  1.258  mean  1.2544  s.d. 0.0335  mean s.e. 0.0401  coverage 0.980
+  aggregate markup, cost-weighted        true  1.223  mean  1.2196  s.d. 0.0324  mean s.e. 0.0390  coverage 0.980
+  mean log markdown of labour            true  0.000  mean  0.0028  s.d. 0.0605  mean s.e. 0.0619  coverage 0.950
+  mean log markdown differs from zero at 5% in 5 of 100 panels; correlation of the markup with the true one 1.000
+ACF, gross output. Price in the control function; markdown of 1.4
+  l    true  0.300  mean  0.2961  s.d. 0.0360  mean s.e. 0.0362  coverage 0.947
+  m    true  0.500  mean  0.4955  s.d. 0.0343  mean s.e. 0.0362  coverage 0.957
+  k    true  0.200  mean  0.2057  s.d. 0.0346  mean s.e. 0.0365  coverage 0.953
+  aggregate markup, sales-weighted       true  1.258  mean  1.2484  s.d. 0.0875  mean s.e. 0.0917  coverage 0.953
+  aggregate markup, cost-weighted        true  1.223  mean  1.2137  s.d. 0.0850  mean s.e. 0.0891  coverage 0.957
+  mean log markdown of labour            true  0.336  mean  0.3269  s.d. 0.1444  mean s.e. 0.1461  coverage 0.960
+  slope of labour's markup on materials' true  1.000  mean  0.9990  s.d. 0.0330  mean s.e. 0.0346  coverage 0.967
+  mean log markdown differs from zero at 5% in 190 of 300 panels; correlation of the markup with the true one 0.999
+ACF, gross output, translog. Price in the control function
+  l    true  0.300  mean  0.2878  s.d. 0.0609  mean s.e. 0.0557  coverage 0.983
+  m    true  0.500  mean  0.6860  s.d. 0.3274  mean s.e. 0.0617  coverage 0.773
+  k    true  0.200  mean  0.0345  s.d. 0.3112  mean s.e. 0.0552  coverage 0.753
+  aggregate markup, sales-weighted       true  1.258  mean  1.7592  s.d. 1.0267  mean s.e. 0.6720  coverage 0.733
+  aggregate markup, cost-weighted        true  1.223  mean  1.6107  s.d. 8.7697  mean s.e. 1906015.2406  coverage 0.793
+  mean log markdown of labour            true  0.000  mean -0.3147  s.d. 0.4182  mean s.e. 1.9237  coverage 0.797
+  mean log markdown differs from zero at 5% in 61 of 300 panels; correlation of the markup with the true one 0.486
+ACF, gross output, translog. Price in the control function; 5,000 firms
+  l    true  0.300  mean  0.2930  s.d. 0.0227  mean s.e. 0.0231  coverage 0.930
+  m    true  0.500  mean  0.7001  s.d. 0.3374  mean s.e. 0.0334  coverage 0.720
+  k    true  0.200  mean  0.0439  s.d. 0.2733  mean s.e. 0.0244  coverage 0.760
+  aggregate markup, sales-weighted       true  1.258  mean  1.7632  s.d. 1.0218  mean s.e. 0.5090  coverage 0.660
+  aggregate markup, cost-weighted        true  1.223  mean  1.8100  s.d. 4.5554  mean s.e. 387566.0671  coverage 0.770
+  mean log markdown of labour            true  0.000  mean -0.2925  s.d. 0.4136  mean s.e. 0.9465  coverage 0.780
+  mean log markdown differs from zero at 5% in 22 of 100 panels; correlation of the markup with the true one 0.530
+BB, gross output, lags by timing, collapsed. Firm effect; input dynamics
+  l    true  0.300  mean  0.3053  s.d. 0.0287  mean s.e. 0.0237  coverage 0.863
+  m    true  0.500  mean  1.1518  s.d. 0.2162  mean s.e. 0.0744  coverage 0.003
+  k    true  0.200  mean -0.3227  s.d. 0.1990  mean s.e. 0.0460  coverage 0.033
+  ρ    true  0.700  mean  0.8179  s.d. 0.1175  mean s.e. 0.0365  coverage 0.180
+  aggregate markup, sales-weighted       true  1.252  mean  2.9409  s.d. 0.5629  mean s.e. 0.2109  coverage 0.003
+  aggregate markup, cost-weighted        true  1.205  mean  2.8050  s.d. 0.5377  mean s.e. 0.2010  coverage 0.003
+  mean log markdown of labour            true  0.000  mean -0.8016  s.d. 0.2708  mean s.e. 0.0877  coverage 0.020
+  mean log markdown differs from zero at 5% in 294 of 300 panels; correlation of the markup with the true one 0.888
+Markups. Value added, materials in fixed proportion, half of marginal cost at the median firm
+  mean markup, true 1.267: with materials' share 1.2660 (s.d. 0.0199, mean s.e. 0.0201, coverage 0.943); from labour's share alone 2.5866
+  correlation with the true markup: with materials' share 1.000; from labour's share alone 0.727
+julia --project=.. montecarlo.jl  1179.08s user 13.72s system 346% cpu 5:44.74 total

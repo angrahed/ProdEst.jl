@@ -1,0 +1,40 @@
+spec,kind,name,value
+prodest_k_nm,b,l, 1.03612430268787e+00
+prodest_k_nm,b,k, 1.43976979035702e-01
+prodest_k,b,l, 7.29895315782166e-01
+prodest_k,b,k, 2.44446524981525e-01
+prodest_kage_nm,b,l, 1.03226943857423e+00
+prodest_kage_nm,b,k, 1.17708332843746e-01
+prodest_kage_nm,b,age,-7.70531875946076e-03
+prodest_kage,b,l, 1.26624460196524e+00
+prodest_kage,b,k,-2.39466439536510e-02
+prodest_kage,b,age,-7.63831380113691e-03
+prodest_kage_att_nm,b,l, 1.02909623697801e+00
+prodest_kage_att_nm,b,k, 1.14827943747376e-01
+prodest_kage_att_nm,b,age,-9.38320785582296e-03
+prodest_kage_att,b,l, 1.28457654774787e+00
+prodest_kage_att,b,k,-4.51639144284412e-02
+prodest_kage_att,b,age,-9.60780371184748e-03
+prodest_op_kage_nm,b,l, 1.02288634484742e+00
+prodest_op_kage_nm,b,k, 1.10411634616931e-01
+prodest_op_kage_nm,b,age,-9.69549156061415e-03
+prodest_op_kage,b,l, 1.26714576168535e+00
+prodest_op_kage,b,k,-2.22722758159777e-02
+prodest_op_kage,b,age,-7.33522537050956e-03
+prodest_kage,se,l, 4.00961443931022e-02
+prodest_kage,se,k, 4.18393643443556e-02
+prodest_kage,se,age, 3.99909317666702e-03
+prodest_k_nm,crit,value, 1.98310522838546e-03
+prodest_k,crit,value, 1.09257780537909e-08
+prodest_k,crit,N, 4.09400000000000e+03
+acfest_k,b,k,-5.81529640478008e-02
+acfest_k,b,l, 1.35701379079792e+00
+acfest_kage,b,k,-3.95509377474612e-02
+acfest_kage,b,age,-9.45541923596295e-03
+acfest_kage,b,l, 1.27862231602325e+00
+acfest_kage_second,b,k,-3.87072141858442e-02
+acfest_kage_second,b,age,-9.46990558030027e-03
+acfest_kage_second,b,l, 1.27707569229965e+00
+acfest_kage,se,k, 1.04713102629383e-02
+acfest_kage,se,age, 8.45934099647551e-04
+acfest_kage,se,l, 1.44684264350299e-02
